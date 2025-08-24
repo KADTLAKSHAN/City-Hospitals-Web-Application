@@ -1,0 +1,125 @@
+.cardmain{
+    margin-top: 186px;
+    padding-left: 50px;
+    position: relative;
+    background: linear-gradient(to bottom, #006666 0%, #0099cc 100%);
+
+}
+
+.cardheading{
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 35px;
+    text-align: center;
+    color: #27c5fa;
+    padding-top: 30px;
+    letter-spacing: 2px;
+    text-decoration: double;
+}
+
+.cardsubheading{
+    color: #33ff3c;
+}
+
+.cardsls{
+    width: 20%;
+    border-radius: 5px;
+    margin: 80px;
+    box-shadow: 2px 2px 10px black;
+    display: inline-block;
+    background-color: #fff;
+    position: absolute;
+    left: 745px;
+}
+
+.cardsls .cardimage{
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.cardsls .cardtitle{
+    text-align: center;
+    font-family: 'Roboto Condensed', sans-serif;
+    padding: 5px;
+}
+
+.cardsls .carddescrip{
+    text-align: center;
+    padding: 4px;
+}
+
+.cardsls .cardbtn{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 200px;
+    height: 40px;
+    background: #1b9464;
+    border: 1px solid #33ff3c;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .4s ease;
+}
+
+.cardsls .cardbtn a{
+    text-decoration: none;
+    color: black;
+    transition: .3s ease;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+
+
+.cardsrs{
+    width: 20%;
+    border-radius: 5px;
+    margin: 80px;
+    box-shadow: 2px 2px 10px black;
+    display: inline-block;
+    background-color: #fff;
+    position: relative;
+    left: 175px;
+}
+
+
+.cardsrs .cardimage{
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.cardsrs .cardtitle{
+    text-align: center;
+    font-family: 'Roboto Condensed', sans-serif;
+    padding: 5px;
+}
+
+.cardsrs .carddescrip{
+    text-align: center;
+    padding: 4px;
+}
+
+.cardsrs .cardbtn{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 200px;
+    height: 40px;
+    background: #1b9464;
+    border: 1px solid #33ff3c;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .4s ease;
+}
+
+.cardsrs .cardbtn a{
+    text-decoration: none;
+    color: black;
+    transition: .3s ease;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.cardbtn:hover{
+    background-color: #33BEFF;
+
+}

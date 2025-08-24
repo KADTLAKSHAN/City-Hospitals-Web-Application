@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.mainpregistermenu{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-top: 40px;
+    
+    
+}
+
+.container{
+    max-width: 700px;
+    width: 100%;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 5px;
+}
+
+.container .pregistertitle{
+    font-size: 25px;
+    font-weight: 500px;
+    position: relative;
+}
+
+.container .pregistertitle::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 30px;
+    background: linear-gradient(135deg, #667db6, #0082c8, #0082c8, #667db6);
+}
+
+.container form .puser-details{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px 0 12px 0;
+}
+
+form .puser-details .pinput-box{
+    margin-bottom: 15px;
+    width: calc(100% / 2 - 20px);
+
+}
+
+.puser-details .pinput-box .details{
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.puser-details .pinput-box input{
+    height: 45px;
+    width: 100%;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 16px;
+    border-bottom-width: 2px;
+    transition: all 0.3s ease;
+}
+
+.puser-details .pinput-box input:focus,
+.puser-details .pinput-box input:valid{
+    border-color: #0082c8;
+}
+
+form .pgender-details .pgender-title{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+form .pgender-details .pcategory{
+    display: flex;
+    width: 80%;
+    margin: 14px 0;
+    justify-content: space-between;
+}
+
+.pgender-details .pcategory label{
+    display: flex;
+    align-items: center;
+}
+
+.pgender-details .pcategory .dot{
+    height: 18px;
+    width: 18px;
+    background: #d9d9d9;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 5px solid transparent;
+    transition: all 0.3s ease;
+}
+
+#dot-1:checked ~ .pcategory label .one,
+#dot-2:checked ~ .pcategory label .two,
+#dot-3:checked ~ .pcategory label .three{
+    border-color: #d9d9d9;
+    background: #9b59b6;
+}
+
+form input[type="radio"]{
+    display: none;
+}
+
+form .pregisterbutton{
+    height: 45px;
+    margin: 45px 0;
+}
+
+form .pregisterbutton input{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    background: linear-gradient(135deg, #667db6, #0082c8, #0082c8, #667db6);
+}
+
+form .pregisterbutton input:hover{
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+}
+
+.prbackground{
+    background: rgb(0, 49 , 64);
+    margin-bottom: -28px;
+    margin-top: -57px;
+    width: 100%;
+    height: 17%;
+}
+
+.selectapp{
+    height: 45px;
+    width: 100%;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 16px;
+    border-bottom-width: 2px;
+    transition: all 0.3s ease;
+}
+
+.labreportfooter{
+    margin-top: -57px;
+}
